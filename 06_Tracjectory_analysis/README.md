@@ -234,15 +234,74 @@ Open the file in Excel, convert the frame numbers into simulation time using the
 
 ## 6. Results and Interpretation
 
-The four calculated parameters provide complementary information about the structural behaviour of the NS1–papain complex:
+## 1. Root Mean Square Deviation (RMSD)
 
-| Parameter | What it helps investigate |
-|---|---|
-| RMSD | Overall structural deviation during simulation |
-| RMSF | Flexibility of individual protein residues |
-| Rg | Overall compactness of the protein complex |
-| SASA | Changes in solvent-accessible surface area |
+![RMSD Plot](plots/RMSD.png)
 
-Together, these analyses help characterise the conformational behaviour and structural stability of the complex throughout the production molecular dynamics simulation.
+RMSD was calculated to investigate the overall structural deviation of the protein complex relative to the reference structure.
+
+### Interpretation
+
+- The RMSD profile shows an initial increase, indicating considerable structural rearrangement during the early part of the simulation.
+- The trajectory subsequently exhibits fluctuations within a relatively elevated range.
+- A noticeable decrease is observed during the later part of the simulation, followed by a comparatively stable region.
+
+These observations suggest that the NS1–papain complex undergoes conformational rearrangements throughout the simulation, with periods of comparatively stable structural behaviour.
+
+## 2. Root Mean Square Fluctuation (RMSF)
+
+![RMSF Plot](plots/RMSF.png)
+
+RMSF was calculated to investigate the positional flexibility of individual Cα atoms across the production trajectory.
+
+### Interpretation
+
+- Most regions exhibit relatively low fluctuations.
+- Several pronounced peaks indicate regions with considerably higher positional flexibility.
+- The initial region also exhibits elevated fluctuations compared with much of the remaining structure.
+
+This indicates that the structural flexibility is not uniformly distributed throughout the complex. Certain regions exhibit greater mobility, potentially corresponding to flexible loops, terminal regions or other mobile structural segments.
+
+## 3. Radius of Gyration (Rg)
+
+![Radius of Gyration Plot](plots/Radius_of_Gyration.png)
+
+The radius of gyration was calculated to investigate changes in the overall compactness of the protein complex throughout the simulation.
+
+### Interpretation
+
+- The Rg profile initially increases, indicating a change in the spatial distribution of atoms.
+- Higher values are observed during the earlier and middle portions of the trajectory.
+- A gradual decreasing trend is observed during the later part of the simulation.
+
+This suggests that the complex undergoes changes in its overall compactness, with a tendency towards a more compact conformation during the later part of the simulated trajectory.
+
+## 4. Solvent Accessible Surface Area (SASA)
+
+![SASA Plot](plots/SASA.png)
+
+SASA was calculated using a solvent probe radius of 1.4 Å to investigate changes in the surface area accessible to solvent molecules.
+
+### Interpretation
+
+- SASA exhibits fluctuations throughout the production simulation.
+- Several regions show increased solvent-accessible surface area, while other regions exhibit lower values.
+- Towards the end of the trajectory, SASA shows a general decrease compared with some of the earlier higher values.
+
+These changes suggest variations in the solvent exposure of the protein complex during the simulation. The decreasing trend may be associated with conformational rearrangements and changes in the accessibility of protein surfaces to solvent.
+
+## Overall Interpretation
+
+The four structural parameters provide complementary information regarding the conformational behaviour of the dengue NS1–papain complex.
+
+The RMSD profile indicates substantial structural rearrangement during the simulation, while RMSF highlights regions exhibiting different levels of positional flexibility.
+
+The radius of gyration suggests changes in the overall compactness of the complex, with a decreasing trend towards the later part of the trajectory. Similarly, the SASA profile indicates variations in solvent exposure throughout the simulation.
+
+Collectively, these observations suggest that the NS1–papain complex undergoes conformational rearrangements accompanied by changes in local flexibility, structural compactness and solvent accessibility during the production molecular dynamics simulation.
+
+These parameters provide an initial structural assessment of the simulated complex. Additional analyses would be required to establish the persistence of specific protein–protein interactions and their functional significance.
+
+
 
 
